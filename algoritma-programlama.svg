@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560" role="img" aria-label="Algoritma ve Programlamaya Giriş kapak görseli">
+  <rect width="420" height="560" fill="#2A3B36"/>
+  <rect x="0" y="0" width="26" height="560" fill="#1C2824"/>
+  <rect x="26" y="0" width="3" height="560" fill="#46635B" opacity="0.7"/>
+  <rect x="46" y="34" width="340" height="492" fill="none" stroke="#E5E0D5" stroke-width="1.5" opacity="0.45"/>
+  <text x="216" y="86" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#C9D4CF" text-anchor="middle">TEMEL BİLİMLER &amp; KODLAMA</text>
+  <line x1="150" y1="102" x2="282" y2="102" stroke="#C45D35" stroke-width="2"/>
+  <text x="216" y="154" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#F8F6F1" text-anchor="middle">Algoritma ve</text>
+  <text x="216" y="188" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#F8F6F1" text-anchor="middle">Programlamaya</text>
+  <text x="216" y="220" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#E5E0D5" text-anchor="middle">Giriş</text>
+  <!-- Akış Diyagramı -->
+  <g transform="translate(106, 250)">
+    <rect x="55" y="4" width="110" height="32" rx="16" fill="#C45D35"/>
+    <text x="110" y="25" font-family="sans-serif" font-size="13" font-weight="600" fill="#F8F6F1" text-anchor="middle">BAŞLA</text>
+    <line x1="110" y1="36" x2="110" y2="56" stroke="#E5E0D5" stroke-width="2"/>
+    <polygon points="110,56 172,88 110,120 48,88" fill="#1B4332" stroke="#E5E0D5" stroke-width="1.8"/>
+    <text x="110" y="93" font-family="monospace" font-size="13" fill="#F8F6F1" text-anchor="middle">n &gt; 0 ?</text>
+    <line x1="48" y1="88" x2="22" y2="88" stroke="#E5E0D5" stroke-width="1.5"/>
+    <line x1="22" y1="88" x2="22" y2="146" stroke="#E5E0D5" stroke-width="1.5"/>
+    <line x1="172" y1="88" x2="198" y2="88" stroke="#E5E0D5" stroke-width="1.5"/>
+    <line x1="198" y1="88" x2="198" y2="146" stroke="#E5E0D5" stroke-width="1.5"/>
+    <rect x="0" y="132" width="76" height="30" rx="4" fill="#F8F6F1" opacity="0.14" stroke="#E5E0D5" stroke-width="1.4"/>
+    <text x="38" y="152" font-family="monospace" font-size="12" fill="#F8F6F1" text-anchor="middle">DÖNGÜ</text>
+    <rect x="144" y="132" width="76" height="30" rx="4" fill="#F8F6F1" opacity="0.14" stroke="#E5E0D5" stroke-width="1.4"/>
+    <text x="182" y="152" font-family="monospace" font-size="12" fill="#F8F6F1" text-anchor="middle">ÇIKTI</text>
+  </g>
+  <text x="216" y="458" font-family="Georgia, serif" font-size="16" fill="#F8F6F1" text-anchor="middle">Rifat Çölkesen</text>
+  <text x="216" y="492" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#AABAB4" text-anchor="middle">BURSA KİTAP TAKASI · KAMPÜS ARŞİVİ</text>
+</svg>
